@@ -1,0 +1,1767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Soumik Dey — Senior DevOps & AI Infrastructure Engineer | Multi-Cloud (AWS · Azure · GCP) Certified</title>
+<meta name="description" content="Soumik Dey — Multi-cloud certified Senior DevOps Engineer (AWS · Azure · GCP) with 6+ years. Developer-turned-DevOps, scaling Generative AI SaaS, ad-tech & healthcare startups from 0 to 1 to millions of users. 40% cloud cost reduction, 99.9% uptime, SOC 2 · HIPAA · PCI DSS · GDPR · ISO 27001 compliant. Mentored 15+ engineers.">
+<meta name="keywords" content="Senior DevOps Engineer, Multi-Cloud Certified, AI Infrastructure Engineer, MLOps Engineer, LLMOps, AI Platform Engineer, AWS Certified Solutions Architect, GCP Cloud Engineer, Azure Certified, Kubernetes Engineer, Terraform Expert, CI/CD GitOps ArgoCD, Cloud Cost Optimization, Vector Database Milvus, MongoDB PostgreSQL Redis Kafka, ELK Nginx, NodeJS Laravel Python, GPU workloads, LLM Infrastructure, Claude Code MCP, AI Agent, Site Reliability Engineering SRE, Platform Engineer, Docker Helm Jenkins, Developer turned DevOps, 0 to 1 startup scaling, MVP to millions users, Soumik Dey, DevOps India Durgapur, SOC 2 HIPAA PCI DSS GDPR ISO 27001 compliance">
+<meta property="og:title" content="Soumik Dey — Senior DevOps & AI Infrastructure Engineer (Multi-Cloud Certified)">
+<meta property="og:description" content="Developer-turned-DevOps. 6+ years scaling AI SaaS from 0 to 1 to millions. Certified across AWS, Azure, GCP. $1M+ saved. 99.9% uptime. 15+ engineers mentored.">
+<meta property="og:type" content="website">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#0f2137">
+<link rel="canonical" href="https://soumikdey.dev">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=DM+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="importmap">
+{
+  "imports": {
+    "motion": "https://cdn.jsdelivr.net/npm/motion@11.11.17/+esm"
+  }
+}
+</script>
+<style>
+:root {
+  --paper: #f4efe6;
+  --paper-2: #ebe4d6;
+  --paper-3: #e0d7c4;
+  --ink: #0f2137;
+  --ink-2: #1a3555;
+  --ink-soft: #415a77;
+  --muted: #778da9;
+  --terracotta: #c8553d;
+  --terracotta-deep: #a0402d;
+  --sand: #d4a574;
+  --sage: #6b8e7f;
+  --display: 'Fraunces', Georgia, serif;
+  --sans: 'DM Sans', system-ui, sans-serif;
+  --mono: 'JetBrains Mono', monospace;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.6;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Paper texture overlay */
+body::before {
+  content: '';
+  position: fixed; inset: 0;
+  background-image:
+    radial-gradient(circle at 20% 30%, rgba(200, 85, 61, 0.02) 0%, transparent 40%),
+    radial-gradient(circle at 80% 70%, rgba(107, 142, 127, 0.02) 0%, transparent 40%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Grain texture */
+body::after {
+  content: '';
+  position: fixed; inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.35'/%3E%3C/svg%3E");
+  opacity: 0.4;
+  pointer-events: none;
+  z-index: 2;
+  mix-blend-mode: multiply;
+}
+
+.container { max-width: 1200px; margin: 0 auto; padding: 0 32px; position: relative; z-index: 3; }
+
+/* ═══ NAV ═══ */
+nav {
+  position: fixed; top: 0; left: 0; right: 0;
+  z-index: 100;
+  padding: 20px 0;
+  background: rgba(244, 239, 230, 0.85);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(15, 33, 55, 0.08);
+  transition: all 0.3s;
+}
+.nav-inner {
+  max-width: 1200px; margin: 0 auto; padding: 0 32px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.nav-brand {
+  font-family: var(--display);
+  font-size: 20px; font-weight: 500;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  text-decoration: none;
+  display: flex; align-items: center; gap: 10px;
+}
+.nav-brand-mark {
+  width: 28px; height: 28px;
+  border: 1.5px solid var(--ink);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 11px;
+  font-family: var(--mono); font-weight: 500;
+  background: var(--paper);
+}
+.nav-links {
+  display: flex; gap: 32px;
+  font-family: var(--mono); font-size: 12px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.nav-links a {
+  color: var(--ink-soft);
+  text-decoration: none;
+  transition: color 0.2s;
+  position: relative;
+}
+.nav-links a:hover { color: var(--terracotta); }
+.nav-cta {
+  font-family: var(--mono); font-size: 11px;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  background: var(--ink); color: var(--paper);
+  padding: 10px 18px; border-radius: 999px;
+  text-decoration: none;
+  transition: all 0.25s;
+}
+.nav-cta:hover { background: var(--terracotta); transform: translateY(-1px); }
+
+/* ═══ HERO ═══ */
+#hero {
+  min-height: 100vh;
+  padding: 160px 0 80px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Topographic contour lines background */
+.contour-bg {
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  pointer-events: none;
+  opacity: 0.45;
+  z-index: 0;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 80px;
+  align-items: center;
+  position: relative;
+  z-index: 3;
+}
+
+.hero-eyebrow {
+  display: inline-flex; align-items: center; gap: 12px;
+  font-family: var(--mono); font-size: 11px;
+  letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--terracotta);
+  margin-bottom: 28px;
+  opacity: 0;
+}
+.hero-eyebrow::before {
+  content: ''; display: block;
+  width: 32px; height: 1px; background: var(--terracotta);
+}
+
+.hero-title {
+  font-family: var(--display);
+  font-size: clamp(44px, 7vw, 88px);
+  font-weight: 400;
+  line-height: 0.98;
+  letter-spacing: -0.035em;
+  color: var(--ink);
+  margin-bottom: 28px;
+}
+.hero-title .word { display: inline-block; overflow: hidden; }
+.hero-title .word span { display: inline-block; opacity: 0; }
+.hero-title em {
+  font-style: italic;
+  font-variation-settings: 'opsz' 144;
+  color: var(--terracotta);
+  font-weight: 300;
+}
+
+.hero-subtitle {
+  font-family: var(--sans);
+  font-size: clamp(17px, 1.6vw, 20px);
+  font-weight: 400;
+  line-height: 1.55;
+  color: var(--ink-soft);
+  max-width: 540px;
+  margin-bottom: 40px;
+  opacity: 0;
+}
+.hero-subtitle strong { color: var(--ink); font-weight: 500; }
+
+.hero-actions { display: flex; gap: 16px; flex-wrap: wrap; opacity: 0; }
+.btn {
+  font-family: var(--sans); font-size: 15px; font-weight: 500;
+  padding: 15px 28px; border-radius: 999px;
+  text-decoration: none; cursor: pointer;
+  transition: all 0.25s ease;
+  display: inline-flex; align-items: center; gap: 10px;
+  border: 1.5px solid transparent;
+}
+.btn-primary {
+  background: var(--ink); color: var(--paper);
+}
+.btn-primary:hover { background: var(--terracotta); transform: translateY(-2px); }
+.btn-ghost {
+  background: transparent; color: var(--ink);
+  border-color: var(--ink);
+}
+.btn-ghost:hover { background: var(--ink); color: var(--paper); }
+.btn .arrow { transition: transform 0.25s; }
+.btn:hover .arrow { transform: translateX(4px); }
+
+/* Hero side panel — identity card */
+.hero-card {
+  position: relative;
+  padding: 36px;
+  background: var(--paper);
+  border: 1px solid rgba(15, 33, 55, 0.12);
+  border-radius: 4px;
+  opacity: 0;
+}
+.hero-card::before {
+  content: '';
+  position: absolute; top: -1px; left: -1px; right: -1px;
+  height: 4px;
+  background: var(--terracotta);
+}
+.hero-card-label {
+  font-family: var(--mono); font-size: 10px;
+  letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--muted); margin-bottom: 24px;
+  display: flex; justify-content: space-between;
+}
+.hero-card-label .dot {
+  width: 6px; height: 6px; border-radius: 50%;
+  background: var(--sage);
+  display: inline-block; margin-right: 6px;
+  box-shadow: 0 0 0 3px rgba(107, 142, 127, 0.2);
+  animation: livepulse 2s ease-in-out infinite;
+}
+@keyframes livepulse {
+  0%, 100% { box-shadow: 0 0 0 3px rgba(107, 142, 127, 0.2); }
+  50% { box-shadow: 0 0 0 6px rgba(107, 142, 127, 0.1); }
+}
+.hero-coords {
+  font-family: var(--mono); font-size: 11px;
+  color: var(--muted);
+  margin-bottom: 24px;
+  border-top: 1px solid rgba(15, 33, 55, 0.08);
+  border-bottom: 1px solid rgba(15, 33, 55, 0.08);
+  padding: 12px 0;
+  display: flex; justify-content: space-between;
+}
+.hero-portrait {
+  width: 100%; aspect-ratio: 1;
+  border-radius: 4px;
+  background: linear-gradient(145deg, var(--ink-2), var(--ink));
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 20px;
+  display: flex; align-items: center; justify-content: center;
+}
+.hero-portrait svg { width: 80%; height: 80%; }
+
+.hero-name {
+  font-family: var(--display);
+  font-size: 22px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  margin-bottom: 4px;
+}
+.hero-role {
+  font-family: var(--mono); font-size: 11px;
+  letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+/* ═══ MARQUEE BAND ═══ */
+.marquee-band {
+  background: var(--ink);
+  color: var(--paper);
+  padding: 22px 0;
+  overflow: hidden;
+  border-top: 1px solid rgba(244, 239, 230, 0.1);
+  border-bottom: 1px solid rgba(244, 239, 230, 0.1);
+  position: relative;
+  z-index: 4;
+}
+.marquee-track {
+  display: flex;
+  gap: 56px;
+  white-space: nowrap;
+  animation: marquee 40s linear infinite;
+  font-family: var(--display);
+  font-size: 22px;
+  font-style: italic;
+  font-weight: 300;
+}
+.marquee-track span { display: inline-flex; align-items: center; gap: 56px; }
+.marquee-track::after {
+  content: '✦'; color: var(--terracotta);
+  font-style: normal;
+}
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ═══ SECTIONS ═══ */
+section { padding: 140px 0; position: relative; }
+
+.section-header {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  gap: 80px;
+  margin-bottom: 80px;
+  align-items: baseline;
+}
+.section-num {
+  font-family: var(--mono); font-size: 12px;
+  letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--terracotta);
+  position: relative;
+  padding-left: 28px;
+}
+.section-num::before {
+  content: ''; position: absolute;
+  left: 0; top: 7px;
+  width: 18px; height: 1px;
+  background: var(--terracotta);
+}
+.section-title {
+  font-family: var(--display);
+  font-size: clamp(32px, 5vw, 56px);
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  max-width: 900px;
+}
+.section-title em {
+  font-style: italic;
+  font-variation-settings: 'opsz' 144;
+  color: var(--terracotta);
+  font-weight: 300;
+}
+
+/* ═══ IMPACT STATS ═══ */
+#impact { background: var(--paper); }
+#impact .contour-bg { opacity: 0.3; }
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+  border-top: 1px solid rgba(15, 33, 55, 0.15);
+  border-bottom: 1px solid rgba(15, 33, 55, 0.15);
+}
+.stat {
+  padding: 40px 24px;
+  border-right: 1px solid rgba(15, 33, 55, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+.stat:last-child { border-right: none; }
+.stat-num {
+  font-family: var(--display);
+  font-size: clamp(38px, 5vw, 64px);
+  font-weight: 400;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  margin-bottom: 14px;
+  display: block;
+}
+.stat-num em {
+  font-style: italic;
+  color: var(--terracotta);
+  font-variation-settings: 'opsz' 144;
+  font-weight: 300;
+}
+.stat-label {
+  font-family: var(--sans); font-size: 14px;
+  color: var(--ink-soft);
+  line-height: 1.4;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+.stat-sub {
+  font-family: var(--mono); font-size: 11px;
+  color: var(--muted);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* ═══ STORY SECTION ═══ */
+#story { background: var(--paper-2); }
+.story-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+.story-text p {
+  font-family: var(--sans);
+  font-size: 18px;
+  line-height: 1.75;
+  color: var(--ink-2);
+  margin-bottom: 22px;
+}
+.story-text p:first-child {
+  font-family: var(--display);
+  font-size: 26px;
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+  color: var(--ink);
+}
+.story-text p:first-child::first-letter {
+  font-family: var(--display);
+  font-size: 56px;
+  float: left;
+  line-height: 0.9;
+  padding: 6px 12px 0 0;
+  color: var(--terracotta);
+  font-weight: 400;
+  font-style: italic;
+  font-variation-settings: 'opsz' 144;
+}
+
+.story-values {
+  display: flex; flex-direction: column; gap: 20px;
+}
+.value-card {
+  padding: 28px;
+  background: var(--paper);
+  border: 1px solid rgba(15, 33, 55, 0.08);
+  border-radius: 4px;
+  border-left: 3px solid var(--terracotta);
+  transition: all 0.3s;
+}
+.value-card:hover {
+  transform: translateX(6px);
+  border-left-color: var(--ink);
+  box-shadow: 0 12px 32px rgba(15, 33, 55, 0.08);
+}
+.value-title {
+  font-family: var(--display); font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 6px;
+  letter-spacing: -0.01em;
+}
+.value-desc {
+  font-size: 15px; color: var(--ink-soft);
+  line-height: 1.6;
+}
+
+/* ═══ JOURNEY (EXPERIENCE) ═══ */
+#journey { background: var(--paper); position: relative; }
+
+.journey-map {
+  position: relative;
+  padding-left: 80px;
+}
+.journey-map::before {
+  content: '';
+  position: absolute;
+  left: 22px; top: 0; bottom: 80px;
+  width: 1px;
+  background: linear-gradient(to bottom,
+    transparent 0%,
+    rgba(15, 33, 55, 0.2) 10%,
+    rgba(15, 33, 55, 0.2) 90%,
+    transparent 100%);
+}
+
+.waypoint {
+  position: relative;
+  margin-bottom: 80px;
+  opacity: 0;
+  transform: translateY(30px);
+}
+.waypoint:last-child { margin-bottom: 0; }
+
+.waypoint-pin {
+  position: absolute;
+  left: -68px; top: 0;
+  width: 44px; height: 44px;
+  display: flex; align-items: center; justify-content: center;
+  background: var(--paper);
+  border: 1.5px solid var(--ink);
+  border-radius: 50%;
+  font-family: var(--mono); font-size: 12px;
+  font-weight: 500;
+  color: var(--ink);
+  z-index: 2;
+  transition: all 0.3s;
+}
+.waypoint:hover .waypoint-pin {
+  background: var(--terracotta);
+  color: var(--paper);
+  border-color: var(--terracotta);
+  transform: scale(1.1);
+}
+.waypoint-pin::before {
+  content: '';
+  position: absolute;
+  inset: -8px;
+  border: 1px dashed rgba(15, 33, 55, 0.15);
+  border-radius: 50%;
+}
+
+.waypoint-meta {
+  display: flex; align-items: center; gap: 14px;
+  font-family: var(--mono); font-size: 11px;
+  letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+.waypoint-meta .divider-dot {
+  width: 3px; height: 3px; background: var(--muted);
+  border-radius: 50%;
+}
+.waypoint-role {
+  font-family: var(--display);
+  font-size: 32px;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+.waypoint-company {
+  font-family: var(--display);
+  font-size: 18px;
+  font-style: italic;
+  font-variation-settings: 'opsz' 144;
+  font-weight: 400;
+  color: var(--terracotta);
+  margin-bottom: 28px;
+}
+
+.waypoint-highlights {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+  margin-bottom: 28px;
+  border-top: 1px solid rgba(15, 33, 55, 0.12);
+  border-bottom: 1px solid rgba(15, 33, 55, 0.12);
+}
+.highlight {
+  padding: 20px 20px 20px 0;
+  border-right: 1px solid rgba(15, 33, 55, 0.08);
+}
+.highlight:last-child { border-right: none; padding-right: 0; }
+.highlight:not(:first-child) { padding-left: 24px; }
+.highlight-num {
+  font-family: var(--display);
+  font-size: 30px;
+  font-weight: 500;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+  line-height: 1;
+  margin-bottom: 6px;
+  display: block;
+}
+.highlight-num em {
+  font-style: italic;
+  color: var(--terracotta);
+  font-weight: 300;
+}
+.highlight-label {
+  font-size: 13px; color: var(--ink-soft);
+  line-height: 1.4;
+}
+
+.waypoint-body {
+  font-size: 16px; color: var(--ink-2);
+  line-height: 1.75;
+  max-width: 720px;
+  margin-bottom: 20px;
+}
+.waypoint-body strong { color: var(--ink); font-weight: 500; }
+
+.waypoint-achievements {
+  list-style: none;
+  margin: 0 0 24px;
+  padding: 0;
+  max-width: 780px;
+}
+.waypoint-achievements li {
+  position: relative;
+  padding: 14px 0 14px 32px;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--ink-2);
+  border-bottom: 1px dashed rgba(15, 33, 55, 0.1);
+  transition: all 0.25s;
+}
+.waypoint-achievements li:last-child { border-bottom: none; }
+.waypoint-achievements li::before {
+  content: '';
+  position: absolute;
+  left: 0; top: 22px;
+  width: 18px; height: 1px;
+  background: var(--terracotta);
+  transition: width 0.25s;
+}
+.waypoint-achievements li::after {
+  content: '';
+  position: absolute;
+  left: 16px; top: 19px;
+  width: 6px; height: 6px;
+  border: 1px solid var(--terracotta);
+  border-radius: 50%;
+  background: var(--paper);
+  transition: background 0.25s;
+}
+.waypoint-achievements li:hover {
+  padding-left: 38px;
+  color: var(--ink);
+}
+.waypoint-achievements li:hover::before { width: 24px; }
+.waypoint-achievements li:hover::after { background: var(--terracotta); }
+.waypoint-achievements li .metric {
+  color: var(--terracotta-deep);
+  font-weight: 500;
+  font-family: var(--display);
+  font-size: 18px;
+  font-style: italic;
+  font-variation-settings: 'opsz' 144;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+}
+.waypoint-achievements li .tool {
+  color: var(--ink);
+  font-weight: 500;
+  background: rgba(15, 33, 55, 0.05);
+  padding: 1px 6px;
+  border-radius: 3px;
+  font-family: var(--mono);
+  font-size: 14px;
+}
+
+.waypoint-tags {
+  display: flex; flex-wrap: wrap; gap: 8px;
+}
+.tag {
+  font-family: var(--mono); font-size: 11px;
+  padding: 6px 12px;
+  background: var(--paper-3);
+  color: var(--ink-2);
+  border-radius: 999px;
+  border: 1px solid rgba(15, 33, 55, 0.06);
+}
+
+/* ═══ TOOLKIT ═══ */
+#toolkit { background: var(--paper-2); }
+.toolkit-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+.toolkit-group { }
+.toolkit-group h3 {
+  font-family: var(--mono); font-size: 11px;
+  letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--terracotta);
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(200, 85, 61, 0.3);
+}
+.toolkit-group ul { list-style: none; }
+.toolkit-group li {
+  font-family: var(--sans); font-size: 16px;
+  color: var(--ink-2);
+  padding: 10px 0;
+  border-bottom: 1px dashed rgba(15, 33, 55, 0.1);
+  display: flex; justify-content: space-between; align-items: center;
+  transition: all 0.25s;
+  cursor: default;
+}
+.toolkit-group li:last-child { border-bottom: none; }
+.toolkit-group li:hover {
+  color: var(--ink); padding-left: 4px;
+}
+.toolkit-group li::after {
+  content: '●';
+  font-size: 8px; color: var(--sage);
+  opacity: 0.6;
+}
+
+/* ═══ CERTS & AWARDS ═══ */
+#credentials { background: var(--paper); }
+.creds-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+}
+.creds-block h3 {
+  font-family: var(--mono); font-size: 11px;
+  letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 28px;
+  display: flex; align-items: center; gap: 12px;
+}
+.creds-block h3::after {
+  content: ''; flex: 1; height: 1px;
+  background: rgba(15, 33, 55, 0.1);
+}
+.cred-item {
+  display: grid;
+  grid-template-columns: 56px 1fr auto;
+  gap: 20px; align-items: center;
+  padding: 22px 0;
+  border-bottom: 1px solid rgba(15, 33, 55, 0.08);
+  transition: all 0.25s;
+}
+.cred-item:last-child { border-bottom: none; }
+.cred-item:hover { padding-left: 8px; }
+.cred-seal {
+  width: 56px; height: 56px;
+  border: 1.5px solid var(--ink);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--display);
+  font-size: 18px; font-style: italic;
+  color: var(--ink);
+  font-variation-settings: 'opsz' 144;
+  position: relative;
+}
+.cred-seal::before {
+  content: ''; position: absolute; inset: -4px;
+  border: 1px dashed rgba(15, 33, 55, 0.2);
+  border-radius: 50%;
+}
+.cred-item.award .cred-seal {
+  background: var(--terracotta);
+  color: var(--paper);
+  border-color: var(--terracotta);
+}
+.cred-title {
+  font-family: var(--display);
+  font-size: 17px; font-weight: 500;
+  color: var(--ink);
+  margin-bottom: 3px;
+  letter-spacing: -0.01em;
+}
+.cred-issuer {
+  font-size: 13px; color: var(--ink-soft);
+}
+.cred-year {
+  font-family: var(--mono); font-size: 11px;
+  color: var(--muted);
+  letter-spacing: 0.1em;
+}
+
+/* ═══ CONTACT ═══ */
+#contact {
+  background: var(--ink);
+  color: var(--paper);
+  position: relative;
+  overflow: hidden;
+}
+#contact .contour-bg { opacity: 0.15; }
+#contact .section-num { color: var(--sand); }
+#contact .section-num::before { background: var(--sand); }
+#contact .section-title {
+  color: var(--paper);
+}
+#contact .section-title em { color: var(--sand); }
+
+.contact-inner {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+.contact-lede {
+  font-family: var(--display);
+  font-size: clamp(24px, 2.6vw, 32px);
+  font-weight: 400;
+  line-height: 1.35;
+  color: var(--paper);
+  margin-bottom: 40px;
+  max-width: 600px;
+}
+.contact-lede em {
+  font-style: italic;
+  font-variation-settings: 'opsz' 144;
+  color: var(--sand);
+  font-weight: 300;
+}
+.contact-methods { display: flex; flex-direction: column; gap: 0; }
+.contact-method {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 22px 0;
+  border-top: 1px solid rgba(244, 239, 230, 0.15);
+  font-family: var(--sans);
+  color: var(--paper);
+  text-decoration: none;
+  transition: all 0.3s;
+  position: relative;
+}
+.contact-methods .contact-method:last-child { border-bottom: 1px solid rgba(244, 239, 230, 0.15); }
+.contact-method:hover { padding-left: 12px; color: var(--sand); }
+.contact-method-label {
+  font-family: var(--mono); font-size: 11px;
+  letter-spacing: 0.16em; text-transform: uppercase;
+  color: var(--muted);
+}
+.contact-method-value {
+  font-family: var(--display); font-size: 18px;
+  font-weight: 400;
+  transition: transform 0.3s;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+.contact-method:hover .contact-method-value { transform: translateX(-8px); }
+.contact-method-arrow {
+  font-family: var(--mono); font-size: 14px;
+  opacity: 0.4;
+  transition: all 0.3s;
+}
+.contact-method:hover .contact-method-arrow {
+  opacity: 1; color: var(--sand);
+  transform: translateX(4px);
+}
+
+/* ═══ FOOTER ═══ */
+footer {
+  background: var(--ink);
+  color: var(--muted);
+  padding: 40px 0;
+  border-top: 1px solid rgba(244, 239, 230, 0.1);
+  font-family: var(--mono); font-size: 12px;
+  letter-spacing: 0.08em;
+}
+.footer-inner {
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 20px;
+}
+
+/* ═══ FLOATING COMPASS ═══ */
+.compass {
+  position: fixed;
+  bottom: 32px; right: 32px;
+  width: 64px; height: 64px;
+  z-index: 50;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+.compass.visible { opacity: 1; }
+
+/* ═══ ANIMATIONS ═══ */
+.reveal { opacity: 0; transform: translateY(30px); }
+.reveal.in { opacity: 1; transform: translateY(0); transition: all 0.9s cubic-bezier(0.16, 1, 0.3, 1); }
+
+@keyframes drawLine {
+  to { stroke-dashoffset: 0; }
+}
+
+/* ═══ RESPONSIVE ═══ */
+@media (max-width: 900px) {
+  .hero-grid, .story-grid, .creds-grid, .contact-inner { grid-template-columns: 1fr; gap: 48px; }
+  .section-header { grid-template-columns: 1fr; gap: 20px; margin-bottom: 48px; }
+  .stats-grid { grid-template-columns: 1fr 1fr; }
+  .toolkit-grid { grid-template-columns: 1fr 1fr; }
+  .stat { border-right: none; border-bottom: 1px solid rgba(15,33,55,0.1); }
+  .stat:nth-child(2n) { border-right: none; }
+  .waypoint-highlights { grid-template-columns: 1fr; }
+  .highlight { border-right: none; border-bottom: 1px solid rgba(15,33,55,0.08); padding: 16px 0 !important; }
+  .highlight:last-child { border-bottom: none; }
+  .nav-links { display: none; }
+  .journey-map { padding-left: 52px; }
+  .waypoint-pin { left: -48px; width: 36px; height: 36px; font-size: 11px; }
+  section { padding: 90px 0; }
+  .container { padding: 0 20px; }
+  .compass { width: 48px; height: 48px; bottom: 20px; right: 20px; }
+}
+@media (max-width: 500px) {
+  .toolkit-grid { grid-template-columns: 1fr; }
+  .waypoint-role { font-size: 26px; }
+  .cred-item { grid-template-columns: 44px 1fr; }
+  .cred-seal { width: 44px; height: 44px; font-size: 14px; }
+  .cred-year { grid-column: 2; margin-top: 4px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ═════════ NAV ═════════ -->
+<nav>
+  <div class="nav-inner">
+    <a href="#hero" class="nav-brand">
+      <span class="nav-brand-mark">SD</span>
+      Soumik Dey
+    </a>
+    <div class="nav-links">
+      <a href="#impact">Impact</a>
+      <a href="#story">Story</a>
+      <a href="#journey">Journey</a>
+      <a href="#toolkit">Toolkit</a>
+    </div>
+    <a href="#contact" class="nav-cta">Get in touch →</a>
+  </div>
+</nav>
+
+<!-- ═════════ HERO ═════════ -->
+<section id="hero">
+  <svg class="contour-bg" viewBox="0 0 1400 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <g fill="none" stroke="#0f2137" stroke-width="0.6">
+      <path d="M-50 400 Q 200 280, 450 360 T 900 340 T 1450 380" stroke-opacity="0.15"/>
+      <path d="M-50 450 Q 200 330, 450 410 T 900 380 T 1450 420" stroke-opacity="0.18"/>
+      <path d="M-50 500 Q 200 380, 450 460 T 900 420 T 1450 460" stroke-opacity="0.2"/>
+      <path d="M-50 550 Q 200 430, 450 510 T 900 470 T 1450 510" stroke-opacity="0.22"/>
+      <path d="M-50 600 Q 200 480, 450 560 T 900 520 T 1450 560" stroke-opacity="0.22"/>
+      <path d="M-50 650 Q 200 540, 450 620 T 900 580 T 1450 610" stroke-opacity="0.2"/>
+      <path d="M-50 700 Q 200 600, 450 680 T 900 640 T 1450 670" stroke-opacity="0.18"/>
+      <path d="M-50 750 Q 200 660, 450 740 T 900 700 T 1450 730" stroke-opacity="0.15"/>
+    </g>
+    <g fill="#c8553d" opacity="0.5">
+      <circle cx="280" cy="380" r="2"/>
+      <circle cx="720" cy="340" r="2"/>
+      <circle cx="1120" cy="390" r="2"/>
+    </g>
+  </svg>
+
+  <div class="container">
+    <div class="hero-grid">
+      <div>
+        <div class="hero-eyebrow" id="hero-eyebrow">Multi-Cloud Certified · Senior DevOps · AI Infrastructure</div>
+        <h1 class="hero-title" id="hero-title">
+          <span class="word"><span>Designing</span></span>
+          <span class="word"><span>resilient</span></span>
+          <br>
+          <span class="word"><span>cloud</span></span>
+          <span class="word"><span><em>atlases.</em></span></span>
+        </h1>
+        <p class="hero-subtitle" id="hero-subtitle">
+          A <strong>developer turned DevOps engineer</strong> — I step into the shoes of the teams I build for. Six years across <strong>AWS, Azure, and GCP</strong>, scaling Generative AI SaaS, ad-tech, and healthcare startups from <strong>0 to 1 — and from 1 to millions of users</strong> — with <strong>$1M+ in annual cloud savings</strong> along the way.
+        </p>
+        <div class="hero-actions" id="hero-actions">
+          <a href="#journey" class="btn btn-primary">Explore the journey <span class="arrow">→</span></a>
+          <a href="#contact" class="btn btn-ghost">Start a conversation</a>
+        </div>
+      </div>
+
+      <aside class="hero-card" id="hero-card">
+        <div class="hero-card-label">
+          <span>Field Record № 042</span>
+          <span><span class="dot"></span>Available</span>
+        </div>
+        <div class="hero-portrait">
+          <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <defs>
+              <radialGradient id="sky" cx="50%" cy="30%" r="80%">
+                <stop offset="0%" stop-color="#2d5a7f"/>
+                <stop offset="60%" stop-color="#1a3555"/>
+                <stop offset="100%" stop-color="#0f2137"/>
+              </radialGradient>
+              <linearGradient id="sea" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#415a77" stop-opacity="0.8"/>
+                <stop offset="100%" stop-color="#1a3555"/>
+              </linearGradient>
+              <linearGradient id="skin" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#d4a574"/>
+                <stop offset="100%" stop-color="#b88554"/>
+              </linearGradient>
+            </defs>
+
+            <!-- Sky/sea background -->
+            <rect width="200" height="200" fill="url(#sky)"/>
+            <rect y="120" width="200" height="80" fill="url(#sea)"/>
+
+            <!-- Stars -->
+            <g fill="#f4efe6" opacity="0.7">
+              <circle cx="32" cy="28" r="0.8"/>
+              <circle cx="168" cy="22" r="0.6"/>
+              <circle cx="56" cy="48" r="0.5"/>
+              <circle cx="148" cy="52" r="0.7"/>
+              <circle cx="180" cy="72" r="0.5"/>
+              <circle cx="20" cy="64" r="0.6"/>
+            </g>
+
+            <!-- Distant clouds -->
+            <g fill="#f4efe6" opacity="0.12">
+              <ellipse cx="40" cy="90" rx="22" ry="3"/>
+              <ellipse cx="160" cy="98" rx="28" ry="3.5"/>
+              <ellipse cx="100" cy="80" rx="18" ry="2.5"/>
+            </g>
+
+            <!-- Wavy sea lines -->
+            <g fill="none" stroke="#f4efe6" stroke-width="0.4" opacity="0.25">
+              <path d="M0 140 Q 25 136, 50 140 T 100 140 T 150 140 T 200 140"/>
+              <path d="M0 155 Q 30 151, 60 155 T 120 155 T 200 155"/>
+              <path d="M0 172 Q 20 168, 40 172 T 80 172 T 120 172 T 160 172 T 200 172"/>
+              <path d="M0 186 Q 28 182, 56 186 T 112 186 T 168 186 T 200 186"/>
+            </g>
+
+            <!-- Sun glow behind wheel -->
+            <circle cx="100" cy="98" r="42" fill="#c8553d" opacity="0.12"/>
+            <circle cx="100" cy="98" r="32" fill="#c8553d" opacity="0.18"/>
+
+            <!-- Kubernetes Helm / Ship's Wheel — outer ring -->
+            <g transform="translate(100, 100)">
+              <!-- Outer pegs (7-fold Kubernetes-like symmetry) -->
+              <g stroke="#c8553d" stroke-width="2" stroke-linecap="round" fill="none">
+                <line x1="0" y1="-42" x2="0" y2="-54"/>
+                <line x1="33.6" y1="-25.2" x2="43.2" y2="-32.4"/>
+                <line x1="41.7" y1="13" x2="53.6" y2="16.8"/>
+                <line x1="26" y1="37.5" x2="33.5" y2="48.2"/>
+                <line x1="-26" y1="37.5" x2="-33.5" y2="48.2"/>
+                <line x1="-41.7" y1="13" x2="-53.6" y2="16.8"/>
+                <line x1="-33.6" y1="-25.2" x2="-43.2" y2="-32.4"/>
+              </g>
+              <!-- Peg tips -->
+              <g fill="#c8553d">
+                <circle cx="0" cy="-54" r="3"/>
+                <circle cx="43.2" cy="-32.4" r="3"/>
+                <circle cx="53.6" cy="16.8" r="3"/>
+                <circle cx="33.5" cy="48.2" r="3"/>
+                <circle cx="-33.5" cy="48.2" r="3"/>
+                <circle cx="-53.6" cy="16.8" r="3"/>
+                <circle cx="-43.2" cy="-32.4" r="3"/>
+              </g>
+              <!-- Outer ring -->
+              <circle cx="0" cy="0" r="42" fill="none" stroke="#c8553d" stroke-width="2.5"/>
+              <circle cx="0" cy="0" r="36" fill="none" stroke="#c8553d" stroke-width="1" opacity="0.5"/>
+              <!-- Inner K8s hexagon (7-pointed wheel spokes) -->
+              <g stroke="#c8553d" stroke-width="1.5" fill="none">
+                <line x1="0" y1="-36" x2="0" y2="36"/>
+                <line x1="-31.2" y1="-18" x2="31.2" y2="18"/>
+                <line x1="-31.2" y1="18" x2="31.2" y2="-18"/>
+              </g>
+              <!-- Central hub -->
+              <circle cx="0" cy="0" r="7" fill="#0f2137" stroke="#c8553d" stroke-width="1.5"/>
+              <circle cx="0" cy="0" r="2.5" fill="#c8553d"/>
+            </g>
+
+            <!-- Voyager silhouette in front of wheel -->
+            <g transform="translate(100, 100)">
+              <!-- Body/coat -->
+              <path d="M -22 28 Q -24 12, -18 2 L -10 -4 L 10 -4 L 18 2 Q 24 12, 22 28 Z"
+                    fill="#0f2137" stroke="#c8553d" stroke-width="0.6"/>
+              <!-- Coat collar detail -->
+              <path d="M -10 -4 L -4 6 L 0 -2 L 4 6 L 10 -4" fill="none" stroke="#c8553d" stroke-width="0.8"/>
+              <!-- Neck -->
+              <rect x="-3.5" y="-10" width="7" height="8" fill="url(#skin)"/>
+              <!-- Head -->
+              <ellipse cx="0" cy="-16" rx="7.5" ry="9" fill="url(#skin)"/>
+              <!-- Hair -->
+              <path d="M -7.5 -20 Q -6 -26, 0 -25 Q 6 -26, 7.5 -20 Q 7 -17, 5 -17 L -5 -17 Q -7 -17, -7.5 -20 Z" fill="#0f2137"/>
+              <!-- Captain's hat / explorer tricorn -->
+              <path d="M -11 -22 Q -10 -28, 0 -29 Q 10 -28, 11 -22 Q 8 -21, 4 -22 Q 0 -23, -4 -22 Q -8 -21, -11 -22 Z" fill="#0f2137"/>
+              <path d="M -11 -22 Q 0 -24, 11 -22" fill="none" stroke="#c8553d" stroke-width="0.8"/>
+              <!-- Hat emblem: small K8s mark -->
+              <circle cx="0" cy="-25" r="1.5" fill="#c8553d"/>
+              <!-- Beard suggestion -->
+              <path d="M -5 -12 Q 0 -9, 5 -12 Q 4 -8, 0 -7 Q -4 -8, -5 -12 Z" fill="#0f2137" opacity="0.4"/>
+              <!-- Spyglass / cable in hand -->
+              <g transform="translate(20, 14) rotate(35)">
+                <rect x="0" y="-1.5" width="10" height="3" fill="#c8553d" rx="0.5"/>
+                <circle cx="11" cy="0" r="1.2" fill="#f4efe6"/>
+              </g>
+              <!-- Arm on wheel -->
+              <path d="M -10 -2 Q -18 4, -20 14 Q -18 18, -14 16 Q -10 8, -8 4 Z" fill="#0f2137"/>
+              <path d="M 8 -2 Q 14 2, 20 12" fill="none" stroke="#0f2137" stroke-width="5" stroke-linecap="round"/>
+            </g>
+
+            <!-- Compass marks on frame -->
+            <g stroke="#f4efe6" stroke-width="1" opacity="0.6">
+              <line x1="100" y1="8" x2="100" y2="14"/>
+              <line x1="100" y1="186" x2="100" y2="192"/>
+              <line x1="8" y1="100" x2="14" y2="100"/>
+              <line x1="186" y1="100" x2="192" y2="100"/>
+            </g>
+            <text x="100" y="6" text-anchor="middle" fill="#f4efe6" font-family="JetBrains Mono, monospace" font-size="6" opacity="0.7">N</text>
+            <text x="100" y="198" text-anchor="middle" fill="#f4efe6" font-family="JetBrains Mono, monospace" font-size="6" opacity="0.5">S</text>
+            <text x="5" y="103" text-anchor="middle" fill="#f4efe6" font-family="JetBrains Mono, monospace" font-size="6" opacity="0.5">W</text>
+            <text x="195" y="103" text-anchor="middle" fill="#f4efe6" font-family="JetBrains Mono, monospace" font-size="6" opacity="0.5">E</text>
+
+            <!-- Frame dashed ring -->
+            <circle cx="100" cy="100" r="94" fill="none" stroke="#f4efe6" stroke-width="0.6" stroke-dasharray="2 4" opacity="0.35"/>
+          </svg>
+        </div>
+        <div class="hero-coords">
+          <span>23.5204° N · 87.3119° E</span>
+          <span>Durgapur, India</span>
+        </div>
+        <div class="hero-name">Soumik Dey</div>
+        <div class="hero-role">Sr. DevOps · AI Infra · Est. 2019</div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ MARQUEE BAND ═════════ -->
+<div class="marquee-band" aria-hidden="true">
+  <div class="marquee-track">
+    <span>AWS ✦ Azure ✦ GCP ✦ Kubernetes ✦ Terraform ✦ Docker ✦ GitOps ✦ ArgoCD ✦ Kafka ✦ Redis ✦ ELK ✦ PostgreSQL ✦ Nginx ✦ NodeJS ✦ MCP Agents ✦ Multi-Cloud ✦</span>
+    <span>AWS ✦ Azure ✦ GCP ✦ Kubernetes ✦ Terraform ✦ Docker ✦ GitOps ✦ ArgoCD ✦ Kafka ✦ Redis ✦ ELK ✦ PostgreSQL ✦ Nginx ✦ NodeJS ✦ MCP Agents ✦ Multi-Cloud ✦</span>
+  </div>
+</div>
+
+<!-- ═════════ IMPACT ═════════ -->
+<section id="impact">
+  <svg class="contour-bg" viewBox="0 0 1400 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g fill="none" stroke="#0f2137" stroke-width="0.5" opacity="0.2">
+      <path d="M0 100 Q 350 60, 700 100 T 1400 100"/>
+      <path d="M0 200 Q 350 160, 700 200 T 1400 200"/>
+      <path d="M0 300 Q 350 260, 700 300 T 1400 300"/>
+      <path d="M0 400 Q 350 360, 700 400 T 1400 400"/>
+      <path d="M0 500 Q 350 460, 700 500 T 1400 500"/>
+    </g>
+  </svg>
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-num">01 · Impact</div>
+      <h2 class="section-title">Numbers from the <em>field.</em></h2>
+    </div>
+
+    <div class="stats-grid reveal">
+      <div class="stat">
+        <span class="stat-num"><em>40<small style="font-size:0.6em">%</small></em></span>
+        <div class="stat-label">Reduction in monthly cloud spend</div>
+        <div class="stat-sub">SGD 40k → 24k</div>
+      </div>
+      <div class="stat">
+        <span class="stat-num">1M<em>+</em></span>
+        <div class="stat-label">AI requests per minute processed</div>
+        <div class="stat-sub">Vector search & embeddings</div>
+      </div>
+      <div class="stat">
+        <span class="stat-num">15<em>+</em></span>
+        <div class="stat-label">Engineers mentored across teams</div>
+        <div class="stat-sub">Across 6 years &amp; 4 companies</div>
+      </div>
+      <div class="stat">
+        <span class="stat-num">0<em>→</em>1</span>
+        <div class="stat-label">Multiple startups scaled from MVP to millions</div>
+        <div class="stat-sub">SaaS · AdTech · Healthcare · AI</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ STORY ═════════ -->
+<section id="story">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-num">02 · Profile</div>
+      <h2 class="section-title">A developer turned DevOps, with a bias for <em>clarity.</em></h2>
+    </div>
+    <div class="story-grid">
+      <div class="story-text reveal">
+        <p>A developer turned DevOps engineer — I've been on both sides of the deploy.</p>
+        <p>I started my career writing backend code in PL/SQL and Java. That shift to infrastructure wasn't a pivot so much as an expansion — I could see the <strong>developer experience problems</strong> from the inside, and wanted to solve them at the systems level. That origin still shapes how I work: the best infrastructure is the one developers don't have to think about.</p>
+        <p>Six years later, I'm <strong>multi-cloud certified across AWS, Azure, and GCP</strong>, and I've helped multiple startups go <strong>from 0 to 1</strong> — shipping MVPs — and from <strong>1 to millions of users</strong>. That includes a Generative AI SaaS out of the US, an ad-tech platform handling over 1M requests per minute, UK NHS healthcare systems, and several AI-native startups running on vector databases and LLM pipelines.</p>
+        <p>What keeps me curious is the intersection of <strong>cost, reliability, and developer happiness</strong>. An infrastructure that breaks at 3 a.m. is a design failure. So is one that quietly burns cash on idle GPUs or one that slows your engineers down. I design around all three.</p>
+        <p>I've built AI agents with Claude Code + MCP, production systems on MongoDB and Milvus, and led compliance audits — <strong>SOC 2 Type II, HIPAA, GDPR, PCI DSS, ISO 27001</strong> — that have unlocked fintech and healthcare enterprise deals. And along the way, <strong>mentored 15+ engineers</strong>. The infrastructure that outlasts me is the one built inside the people I work with.</p>
+      </div>
+      <div class="story-values reveal">
+        <div class="value-card">
+          <div class="value-title">Developer-first infrastructure</div>
+          <div class="value-desc">I was a developer before I was a DevOps engineer — so I build systems my teammates actually want to use. Fast deploys, clear logs, sensible defaults.</div>
+        </div>
+        <div class="value-card">
+          <div class="value-title">0 → 1 → millions</div>
+          <div class="value-desc">I've scaled products from MVP to millions of users. Early-stage decisions compound — I design for where you'll be, not just where you are.</div>
+        </div>
+        <div class="value-card">
+          <div class="value-title">Cost is a feature</div>
+          <div class="value-desc">$1M+ saved in annual cloud spend across clients. For AI workloads especially, cloud economics deserves code-review-level scrutiny.</div>
+        </div>
+        <div class="value-card">
+          <div class="value-title">Security-first, not security-last</div>
+          <div class="value-desc">SOC 2, HIPAA, PCI DSS, GDPR, ISO 27001 — I design systems that handle sensitive data and pass audits by default.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ JOURNEY ═════════ -->
+<section id="journey">
+  <svg class="contour-bg" viewBox="0 0 1400 1800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g fill="none" stroke="#0f2137" stroke-width="0.5" opacity="0.15">
+      <path d="M0 200 Q 350 160, 700 220 T 1400 180"/>
+      <path d="M0 500 Q 350 460, 700 520 T 1400 480"/>
+      <path d="M0 800 Q 350 760, 700 820 T 1400 780"/>
+      <path d="M0 1100 Q 350 1060, 700 1120 T 1400 1080"/>
+      <path d="M0 1400 Q 350 1360, 700 1420 T 1400 1380"/>
+    </g>
+  </svg>
+
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-num">03 · Journey</div>
+      <h2 class="section-title">Waypoints across a <em>six-year expedition.</em></h2>
+    </div>
+
+    <div class="journey-map">
+
+      <article class="waypoint" data-waypoint>
+        <div class="waypoint-pin">04</div>
+        <div class="waypoint-meta">
+          <span>Dec 2024 — Present</span>
+          <span class="divider-dot"></span>
+          <span>Remote · Multi-Client</span>
+        </div>
+        <h3 class="waypoint-role">Freelance Lead DevOps &amp; AI Infrastructure Engineer</h3>
+        <div class="waypoint-company">Independent · AI Platforms &amp; Multi-Cloud Practice</div>
+        <div class="waypoint-highlights">
+          <div class="highlight">
+            <span class="highlight-num">15<em>+</em></span>
+            <div class="highlight-label">Engineers mentored career-wide</div>
+          </div>
+          <div class="highlight">
+            <span class="highlight-num">1M<em>+</em></span>
+            <div class="highlight-label">AI requests/min processed</div>
+          </div>
+          <div class="highlight">
+            <span class="highlight-num">5<em>×</em></span>
+            <div class="highlight-label">Compliance standards</div>
+          </div>
+        </div>
+        <ul class="waypoint-achievements">
+          <li>Leading engineering teams building infrastructure for a <span class="metric">Generative AI-based SaaS platform</span> handling millions of docs &amp; inference requests monthly</li>
+          <li>Architected production <span class="tool">Kubernetes</span> clusters with <span class="tool">Helm</span> delivering <span class="metric">99.9% uptime</span></li>
+          <li>Ran high-availability deployments of <span class="tool">MongoDB</span>, <span class="tool">PostgreSQL</span>, <span class="tool">Redis</span> &amp; <span class="tool">Milvus</span> vector DB for low-latency embedding retrieval</li>
+          <li>Cut monthly cloud spend from <span class="metric">SGD 40k → 24k (40% savings)</span> without compromising AI workload performance</li>
+          <li>Engineered multi-cloud strategy across <span class="tool">AWS</span> / <span class="tool">GCP</span> / <span class="tool">Azure</span> with failover for mission-critical inference pipelines</li>
+          <li>Built a Slack AI agent using <span class="tool">MCP</span> + <span class="tool">Claude Code</span> that connects to <span class="tool">Signoz</span> &amp; <span class="tool">Grafana</span> to detect failures autonomously</li>
+          <li>Shipped <span class="tool">GitHub Actions</span> + <span class="tool">ArgoCD</span> GitOps — deployments went from <span class="metric">2×/week → multiple per day</span></li>
+          <li>Designed a Data Management Platform ingesting <span class="metric">&gt;1 million requests/min</span> for an ad-tech client using <span class="tool">Kafka</span> &amp; <span class="tool">Redis</span></li>
+          <li>Achieved compliance across <span class="metric">SOC 2 Type II · GDPR · HIPAA · PCI DSS · ISO 27001</span> — unlocking fintech &amp; healthcare AI enterprise clients</li>
+          <li>Mentored <span class="metric">15+ engineers</span> career-wide, growing DevOps capability on every team joined</li>
+        </ul>
+        <div class="waypoint-tags">
+          <span class="tag">Kubernetes</span><span class="tag">Helm</span><span class="tag">ArgoCD</span><span class="tag">Multi-Cloud</span><span class="tag">Milvus Vector DB</span><span class="tag">MongoDB</span><span class="tag">PostgreSQL</span><span class="tag">Kafka</span><span class="tag">Redis</span><span class="tag">MCP</span><span class="tag">Claude Code</span><span class="tag">AI Agents</span><span class="tag">SOC 2</span><span class="tag">PCI DSS</span><span class="tag">HIPAA</span><span class="tag">GitOps</span><span class="tag">Team Leadership</span>
+        </div>
+      </article>
+
+      <article class="waypoint" data-waypoint>
+        <div class="waypoint-pin">03</div>
+        <div class="waypoint-meta">
+          <span>Sep 2022 — Oct 2024</span>
+          <span class="divider-dot"></span>
+          <span>Avoma · AI Meeting Intelligence</span>
+        </div>
+        <h3 class="waypoint-role">Senior DevOps Engineer</h3>
+        <div class="waypoint-company">Avoma · SaaS Platform</div>
+        <div class="waypoint-highlights">
+          <div class="highlight">
+            <span class="highlight-num">$50<em>k</em></span>
+            <div class="highlight-label">Monthly cloud savings</div>
+          </div>
+          <div class="highlight">
+            <span class="highlight-num">24<em>×</em></span>
+            <div class="highlight-label">Deployment speed gain</div>
+          </div>
+          <div class="highlight">
+            <span class="highlight-num">500<em>+</em></span>
+            <div class="highlight-label">EC2 instances managed</div>
+          </div>
+        </div>
+        <ul class="waypoint-achievements">
+          <li>Joined as the <span class="metric">2nd DevOps hire</span> — transformed manual AWS infrastructure into fully automated <span class="tool">Terraform</span> IaC</li>
+          <li>Reduced monthly cloud costs from <span class="metric">~$120k → ~$70k</span> through architectural optimization</li>
+          <li>Slashed deployment time for <span class="metric">500+ EC2 instances from 8 hrs → 20 mins</span> using <span class="tool">AWS CodeDeploy</span> + Python Fabric</li>
+          <li>Dockerized services for migration from <span class="tool">EC2</span> to <span class="tool">AWS ECS</span> — better autoscaling and resource utilization</li>
+          <li>Built <span class="tool">GitHub Actions</span> CI/CD with self-hosted runners — cut GitHub costs by <span class="metric">30%</span></li>
+          <li>Orchestrated <span class="metric">x86 → ARM migration</span> across the fleet for cost-performance gains</li>
+          <li>Ensured <span class="metric">SOC 2 Type II compliance</span> using VPC Flow Logs, GuardDuty, KMS, Inspector, AWS Backup</li>
+          <li>Designed auto-scaling for Celery workers with <span class="tool">SQS</span> + <span class="tool">ASG</span> + <span class="tool">Lambda</span> + <span class="tool">EventBridge</span> — faster batch processing at lower cost</li>
+          <li>Implemented centralized observability with <span class="tool">Prometheus</span>, <span class="tool">Loki</span>, <span class="tool">Grafana</span> &amp; <span class="tool">Datadog</span> — migrated away from Mezmo LogDNA</li>
+          <li>Used <span class="tool">Hashicorp Packer</span> for error-free, rapid AMI baking</li>
+        </ul>
+        <div class="waypoint-tags">
+          <span class="tag">AWS</span><span class="tag">Terraform</span><span class="tag">ECS</span><span class="tag">Docker</span><span class="tag">GitHub Actions</span><span class="tag">Packer</span><span class="tag">SOC 2</span><span class="tag">Prometheus</span><span class="tag">Grafana</span><span class="tag">Datadog</span>
+        </div>
+      </article>
+
+      <article class="waypoint" data-waypoint>
+        <div class="waypoint-pin">02</div>
+        <div class="waypoint-meta">
+          <span>Jul 2021 — Sep 2022</span>
+          <span class="divider-dot"></span>
+          <span>Interneuron CIC · UK Healthcare</span>
+        </div>
+        <h3 class="waypoint-role">DevOps Engineer</h3>
+        <div class="waypoint-company">Interneuron CIC · NHS Systems</div>
+        <div class="waypoint-highlights">
+          <div class="highlight">
+            <span class="highlight-num">1<em>st</em></span>
+            <div class="highlight-label">DevOps hire at org</div>
+          </div>
+          <div class="highlight">
+            <span class="highlight-num">20<em>%</em></span>
+            <div class="highlight-label">Cost reduction delivered</div>
+          </div>
+          <div class="highlight">
+            <span class="highlight-num">Azure<em>→</em>AWS</span>
+            <div class="highlight-label">Cloud migration led</div>
+          </div>
+        </div>
+        <ul class="waypoint-achievements">
+          <li>Joined as the <span class="metric">first DevOps hire</span> — owned &amp; built entire <span class="tool">AWS</span> infrastructure from ground up</li>
+          <li>Led <span class="metric">Azure → AWS migration</span> for UK hospital management systems (digital patient &amp; medicine platform)</li>
+          <li>Achieved <span class="metric">20% cost reduction</span> by Dockerizing .NET apps to <span class="tool">ECS</span> + moving frontend to <span class="tool">S3</span> + <span class="tool">CloudFront</span></li>
+          <li>Built CI/CD pipelines across <span class="tool">Jenkins</span>, <span class="tool">Azure DevOps</span> &amp; <span class="tool">AWS CodeDeploy</span> — multi-environment support</li>
+          <li>Automated day-to-day ops (nightly scans, Azure AD management) using <span class="tool">Ansible</span>, <span class="tool">Jenkins</span> &amp; Python</li>
+          <li>Architected AWS components: <span class="tool">ASG</span>, <span class="tool">ELB</span>, <span class="tool">RDS</span>, <span class="tool">S3</span>, <span class="tool">CloudWatch</span>, <span class="tool">IAM</span></li>
+          <li>Implemented fully functional CI/CD in Jenkins — enabled automatic releases for open-source projects</li>
+          <li>Collaborated with AWS Solution Architects to integrate <span class="tool">Amazon Chime</span> — enhanced product communication capabilities</li>
+        </ul>
+        <div class="waypoint-tags">
+          <span class="tag">AWS</span><span class="tag">Azure</span><span class="tag">Jenkins</span><span class="tag">Docker</span><span class="tag">Ansible</span><span class="tag">ECS</span><span class="tag">CloudFront</span><span class="tag">Healthcare</span>
+        </div>
+      </article>
+
+      <article class="waypoint" data-waypoint>
+        <div class="waypoint-pin">01</div>
+        <div class="waypoint-meta">
+          <span>May 2019 — Jul 2021</span>
+          <span class="divider-dot"></span>
+          <span>Tata Consultancy Services · Govt of West Bengal</span>
+        </div>
+        <h3 class="waypoint-role">System Engineer</h3>
+        <div class="waypoint-company">TCS · Digital Government Platform</div>
+        <div class="waypoint-highlights">
+          <div class="highlight">
+            <span class="highlight-num">70<em>%</em></span>
+            <div class="highlight-label">Support tickets reduced</div>
+          </div>
+          <div class="highlight">
+            <span class="highlight-num">4<em>×</em></span>
+            <div class="highlight-label">Fresco Play awards won</div>
+          </div>
+          <div class="highlight">
+            <span class="highlight-num">Govt</span>
+            <div class="highlight-label">Mission-critical systems</div>
+          </div>
+        </div>
+        <ul class="waypoint-achievements">
+          <li>Spearheaded digital transformation of financial management system for <span class="metric">Government of West Bengal</span></li>
+          <li>Built backend business logic in <span class="tool">Oracle PL/SQL</span>, <span class="tool">Java</span> &amp; integrated <span class="tool">Git</span> / <span class="tool">SVN</span> workflows</li>
+          <li>Reduced repetitive support tickets by <span class="metric">~70%</span> through automated cron jobs &amp; PL/SQL scripts</li>
+          <li>Acted as <span class="metric">Talent Development SPOC</span> — won <span class="metric">Fresco Play Miles Award × 4</span></li>
+          <li>Integrated PL/SQL procedures &amp; schedulers for streamlined, error-free financial workflows</li>
+        </ul>
+        <div class="waypoint-tags">
+          <span class="tag">PL/SQL</span><span class="tag">Java</span><span class="tag">Git</span><span class="tag">Oracle</span><span class="tag">Shell Scripting</span><span class="tag">On-Prem</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ TOOLKIT ═════════ -->
+<section id="toolkit">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-num">04 · Toolkit</div>
+      <h2 class="section-title">The instruments I <em>navigate</em> with.</h2>
+    </div>
+    <div class="toolkit-grid reveal">
+      <div class="toolkit-group">
+        <h3>Cloud Platforms</h3>
+        <ul>
+          <li>Amazon Web Services</li>
+          <li>Google Cloud Platform</li>
+          <li>Microsoft Azure</li>
+          <li>Cloudflare</li>
+          <li>Linux</li>
+          <li>Nginx</li>
+        </ul>
+      </div>
+      <div class="toolkit-group">
+        <h3>Orchestration</h3>
+        <ul>
+          <li>Kubernetes</li>
+          <li>Helm</li>
+          <li>ArgoCD</li>
+          <li>Docker</li>
+          <li>ECS / Fargate</li>
+        </ul>
+      </div>
+      <div class="toolkit-group">
+        <h3>AI &amp; Data Infra</h3>
+        <ul>
+          <li>Milvus Vector DB</li>
+          <li>MongoDB</li>
+          <li>PostgreSQL</li>
+          <li>Redis</li>
+          <li>Kafka</li>
+          <li>ELK Stack</li>
+          <li>MCP + Claude Code</li>
+          <li>LLM Agents</li>
+        </ul>
+      </div>
+      <div class="toolkit-group">
+        <h3>Languages &amp; Automation</h3>
+        <ul>
+          <li>Python</li>
+          <li>NodeJS</li>
+          <li>Laravel / PHP</li>
+          <li>Terraform</li>
+          <li>Ansible</li>
+          <li>GitHub Actions</li>
+          <li>Jenkins</li>
+          <li>Azure DevOps</li>
+          <li>Packer</li>
+        </ul>
+      </div>
+      <div class="toolkit-group">
+        <h3>Observability</h3>
+        <ul>
+          <li>Prometheus</li>
+          <li>Grafana + Loki</li>
+          <li>Signoz</li>
+          <li>Datadog</li>
+          <li>Sentry</li>
+          <li>BetterStack</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ CREDENTIALS ═════════ -->
+<section id="credentials">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-num">05 · Credentials</div>
+      <h2 class="section-title">Certifications &amp; <em>recognition.</em></h2>
+    </div>
+    <div class="creds-grid">
+      <div class="creds-block reveal">
+        <h3>Certifications</h3>
+        <div class="cred-item">
+          <div class="cred-seal">AWS</div>
+          <div>
+            <div class="cred-title">Solutions Architect — Associate</div>
+            <div class="cred-issuer">Amazon Web Services</div>
+          </div>
+          <div class="cred-year">2023</div>
+        </div>
+        <div class="cred-item">
+          <div class="cred-seal">GCP</div>
+          <div>
+            <div class="cred-title">Associate Cloud Engineer</div>
+            <div class="cred-issuer">Google Cloud Platform</div>
+          </div>
+          <div class="cred-year">2022</div>
+        </div>
+        <div class="cred-item">
+          <div class="cred-seal">AZ</div>
+          <div>
+            <div class="cred-title">Azure Fundamentals · AZ-900</div>
+            <div class="cred-issuer">Microsoft</div>
+          </div>
+          <div class="cred-year">2021</div>
+        </div>
+        <div class="cred-item">
+          <div class="cred-seal">K8s</div>
+          <div>
+            <div class="cred-title">Kubernetes for Beginners</div>
+            <div class="cred-issuer">KodeKloud · Udemy</div>
+          </div>
+          <div class="cred-year">2022</div>
+        </div>
+      </div>
+
+      <div class="creds-block reveal">
+        <h3>Recognition</h3>
+        <div class="cred-item award">
+          <div class="cred-seal">✦</div>
+          <div>
+            <div class="cred-title">Fresco Play Miles Award · ×4</div>
+            <div class="cred-issuer">Tata Consultancy Services</div>
+          </div>
+          <div class="cred-year">2019–21</div>
+        </div>
+        <div class="cred-item award">
+          <div class="cred-seal">✦</div>
+          <div>
+            <div class="cred-title">Director's Choice Award</div>
+            <div class="cred-issuer">Institute of Engineering &amp; Management</div>
+          </div>
+          <div class="cred-year">2019</div>
+        </div>
+        <div class="cred-item award">
+          <div class="cred-seal">✦</div>
+          <div>
+            <div class="cred-title">E-Cell of the Year · National Winner</div>
+            <div class="cred-issuer">Wadhwani Foundation</div>
+          </div>
+          <div class="cred-year">2018</div>
+        </div>
+        <div class="cred-item award">
+          <div class="cred-seal">✦</div>
+          <div>
+            <div class="cred-title">Graphics Lead · Techno-Management Fest</div>
+            <div class="cred-issuer">IEM, Kolkata</div>
+          </div>
+          <div class="cred-year">2018</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ CONTACT ═════════ -->
+<section id="contact">
+  <svg class="contour-bg" viewBox="0 0 1400 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g fill="none" stroke="#f4efe6" stroke-width="0.6">
+      <path d="M-50 300 Q 350 220, 700 300 T 1450 280" stroke-opacity="0.2"/>
+      <path d="M-50 400 Q 350 320, 700 400 T 1450 380" stroke-opacity="0.25"/>
+      <path d="M-50 500 Q 350 420, 700 500 T 1450 480" stroke-opacity="0.3"/>
+      <path d="M-50 600 Q 350 520, 700 600 T 1450 580" stroke-opacity="0.25"/>
+      <path d="M-50 700 Q 350 620, 700 700 T 1450 680" stroke-opacity="0.2"/>
+    </g>
+  </svg>
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-num">06 · Contact</div>
+      <h2 class="section-title">Starting the <em>next chapter.</em></h2>
+    </div>
+    <div class="contact-inner">
+      <div class="reveal">
+        <p class="contact-lede">
+          If you're scaling an <em>AI platform</em>, shipping an MVP, migrating clouds, or preparing for a compliance audit — I'd love to hear about it.
+        </p>
+        <p style="font-size: 16px; color: rgba(244,239,230,0.7); line-height: 1.6; max-width: 500px;">
+          Currently looking for my <strong style="color:var(--sand)">next milestone</strong> — senior DevOps, AI infrastructure &amp; platform engineering roles, plus select consulting. Remote-first, comfortable with global teams across time zones.
+        </p>
+      </div>
+      <div class="contact-methods reveal">
+        <a href="mailto:soumikdey.fcb@gmail.com" class="contact-method">
+          <div>
+            <div class="contact-method-label">Email</div>
+            <div class="contact-method-value">soumikdey.fcb@gmail.com</div>
+          </div>
+          <span class="contact-method-arrow">→</span>
+        </a>
+        <a href="tel:+919609677817" class="contact-method">
+          <div>
+            <div class="contact-method-label">Phone</div>
+            <div class="contact-method-value">+91 9609 677 817</div>
+          </div>
+          <span class="contact-method-arrow">→</span>
+        </a>
+        <a href="https://www.linkedin.com/in/soumik-dey-b8809b128" target="_blank" rel="noopener" class="contact-method">
+          <div>
+            <div class="contact-method-label">LinkedIn</div>
+            <div class="contact-method-value">linkedin.com/in/soumik-dey-b8809b128</div>
+          </div>
+          <span class="contact-method-arrow">→</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ FOOTER ═════════ -->
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <div>© 2026 Soumik Dey · Senior DevOps Engineer</div>
+      <div>Built with care from Durgapur, India</div>
+    </div>
+  </div>
+</footer>
+
+<!-- ═════════ COMPASS ═════════ -->
+<div class="compass" id="compass" aria-hidden="true">
+  <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="32" cy="32" r="30" fill="#0f2137" stroke="#c8553d" stroke-width="1.5"/>
+    <circle cx="32" cy="32" r="24" fill="none" stroke="#f4efe6" stroke-width="0.5" stroke-dasharray="1 3" opacity="0.6"/>
+    <g id="compass-needle" transform-origin="32 32">
+      <polygon points="32,12 35,32 32,30 29,32" fill="#c8553d"/>
+      <polygon points="32,52 35,32 32,34 29,32" fill="#f4efe6" opacity="0.5"/>
+    </g>
+    <circle cx="32" cy="32" r="2" fill="#f4efe6"/>
+    <text x="32" y="10" text-anchor="middle" fill="#f4efe6" font-family="JetBrains Mono, monospace" font-size="6" opacity="0.7">N</text>
+  </svg>
+</div>
+
+<!-- ═════════ SEO SCHEMA ═════════ -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Soumik Dey",
+  "jobTitle": "Senior DevOps & AI Infrastructure Engineer",
+  "description": "Multi-cloud certified Senior DevOps Engineer (AWS · Azure · GCP) with 6+ years. Developer-turned-DevOps specializing in AI platforms, Kubernetes, Terraform, vector databases, and LLM infrastructure. Helped startups go from 0 to 1 and scale to millions of users. Mentored 15+ engineers. SOC 2, HIPAA, PCI DSS, GDPR, ISO 27001 compliance expert.",
+  "email": "soumikdey.fcb@gmail.com",
+  "telephone": "+919609677817",
+  "url": "https://soumikdey.dev",
+  "address": { "@type": "PostalAddress", "addressLocality": "Durgapur", "addressCountry": "IN" },
+  "sameAs": ["https://www.linkedin.com/in/soumik-dey-b8809b128"],
+  "knowsAbout": ["AWS", "Amazon Web Services", "Azure", "Microsoft Azure", "GCP", "Google Cloud Platform", "Multi-Cloud", "Kubernetes", "Terraform", "Docker", "Helm", "ArgoCD", "GitOps", "CI/CD", "Jenkins", "GitHub Actions", "Azure DevOps", "Ansible", "Python", "NodeJS", "Laravel", "PHP", "PostgreSQL", "MongoDB", "Redis", "Kafka", "ELK Stack", "Elasticsearch", "Nginx", "Linux", "Grafana", "Prometheus", "Loki", "Signoz", "Datadog", "Sentry", "Milvus", "Vector Databases", "LLM Infrastructure", "MCP Protocol", "Claude Code", "AI Agents", "MLOps", "LLMOps", "Generative AI", "AI Platform Engineering", "Infrastructure as Code", "Site Reliability Engineering", "SRE", "Platform Engineering", "Cloud Cost Optimization", "GPU Workloads", "SOC 2", "HIPAA", "PCI DSS", "GDPR", "ISO 27001", "Startup Scaling", "MVP Development", "0 to 1", "Team Leadership", "Engineering Mentorship", "Developer Experience"],
+  "hasCredential": [
+    {"@type": "EducationalOccupationalCredential", "name": "AWS Certified Solutions Architect - Associate", "credentialCategory": "certification"},
+    {"@type": "EducationalOccupationalCredential", "name": "Google Cloud Associate Cloud Engineer", "credentialCategory": "certification"},
+    {"@type": "EducationalOccupationalCredential", "name": "Microsoft Azure Fundamentals AZ-900", "credentialCategory": "certification"}
+  ],
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "Institute of Engineering & Management, Kolkata"
+  },
+  "workLocation": { "@type": "Place", "name": "Remote · Global" }
+}
+</script>
+
+<script type="module">
+import { animate, inView, scroll, stagger } from 'motion';
+
+// ═══ HERO ENTRANCE ═══
+
+// Split hero title words into letters for stagger
+const heroTitleSpans = document.querySelectorAll('#hero-title .word span');
+animate(
+  heroTitleSpans,
+  { y: [60, 0], opacity: [0, 1] },
+  { delay: stagger(0.1, { startDelay: 0.2 }), duration: 0.9, ease: [0.16, 1, 0.3, 1] }
+);
+
+animate('#hero-eyebrow', { opacity: [0, 1], y: [-10, 0] }, { duration: 0.7, delay: 0.1 });
+animate('#hero-subtitle', { opacity: [0, 1], y: [20, 0] }, { duration: 0.9, delay: 0.7 });
+animate('#hero-actions', { opacity: [0, 1], y: [20, 0] }, { duration: 0.9, delay: 0.9 });
+animate('#hero-card', { opacity: [0, 1], x: [40, 0] }, { duration: 1.1, delay: 0.5, ease: [0.16, 1, 0.3, 1] });
+
+// ═══ SCROLL-TRIGGERED REVEALS ═══
+document.querySelectorAll('.reveal').forEach(el => {
+  inView(el, () => {
+    el.classList.add('in');
+  }, { margin: '-80px' });
+});
+
+// ═══ WAYPOINT REVEALS (staggered children) ═══
+document.querySelectorAll('[data-waypoint]').forEach((wp, i) => {
+  inView(wp, () => {
+    animate(wp,
+      { opacity: [0, 1], y: [40, 0] },
+      { duration: 0.9, ease: [0.16, 1, 0.3, 1] }
+    );
+    const pin = wp.querySelector('.waypoint-pin');
+    animate(pin,
+      { scale: [0, 1.2, 1], rotate: [-90, 0] },
+      { duration: 0.7, delay: 0.2, ease: [0.16, 1, 0.3, 1] }
+    );
+    const highlights = wp.querySelectorAll('.highlight-num');
+    animate(highlights,
+      { opacity: [0, 1], y: [12, 0] },
+      { delay: stagger(0.1, { startDelay: 0.4 }), duration: 0.6 }
+    );
+    const bullets = wp.querySelectorAll('.waypoint-achievements li');
+    if (bullets.length) {
+      animate(bullets,
+        { opacity: [0, 1], x: [-12, 0] },
+        { delay: stagger(0.06, { startDelay: 0.5 }), duration: 0.5 }
+      );
+    }
+    const tags = wp.querySelectorAll('.tag');
+    animate(tags,
+      { opacity: [0, 1], scale: [0.8, 1] },
+      { delay: stagger(0.04, { startDelay: 0.6 }), duration: 0.5 }
+    );
+  }, { margin: '-100px' });
+});
+
+// ═══ STATS COUNT-UP ═══
+inView('#impact .stats-grid', () => {
+  document.querySelectorAll('#impact .stat').forEach((s, i) => {
+    animate(s, { opacity: [0, 1], y: [30, 0] }, { duration: 0.7, delay: i * 0.15 });
+  });
+});
+
+// ═══ VALUE CARDS STAGGER ═══
+inView('.story-values', (info) => {
+  animate('.value-card',
+    { opacity: [0, 1], x: [30, 0] },
+    { delay: stagger(0.12), duration: 0.7 }
+  );
+});
+
+// ═══ TOOLKIT STAGGER ═══
+inView('.toolkit-grid', () => {
+  animate('.toolkit-group',
+    { opacity: [0, 1], y: [20, 0] },
+    { delay: stagger(0.08), duration: 0.6 }
+  );
+});
+
+// ═══ CRED ITEMS STAGGER ═══
+inView('.creds-block', () => {
+  animate('.cred-item',
+    { opacity: [0, 1], x: [-20, 0] },
+    { delay: stagger(0.08), duration: 0.6 }
+  );
+});
+
+// ═══ CONTACT METHODS ═══
+inView('.contact-methods', () => {
+  animate('.contact-method',
+    { opacity: [0, 1], y: [15, 0] },
+    { delay: stagger(0.1), duration: 0.6 }
+  );
+});
+
+// ═══ COMPASS PARALLAX + ROTATION ═══
+const compass = document.getElementById('compass');
+const needle = document.getElementById('compass-needle');
+let compassShown = false;
+
+scroll((progress, info) => {
+  // Show compass after hero
+  if (info.y.current > window.innerHeight * 0.5) {
+    if (!compassShown) { compass.classList.add('visible'); compassShown = true; }
+  } else {
+    if (compassShown) { compass.classList.remove('visible'); compassShown = false; }
+  }
+  // Rotate needle based on scroll
+  if (needle) {
+    needle.style.transform = `rotate(${progress * 720}deg)`;
+  }
+});
+
+// ═══ NAV SCROLL STATE ═══
+const nav = document.querySelector('nav');
+scroll((progress, info) => {
+  if (info.y.current > 40) {
+    nav.style.padding = '12px 0';
+    nav.style.borderBottomColor = 'rgba(15, 33, 55, 0.12)';
+  } else {
+    nav.style.padding = '20px 0';
+    nav.style.borderBottomColor = 'rgba(15, 33, 55, 0.08)';
+  }
+});
+
+// ═══ PARALLAX CONTOURS ═══
+document.querySelectorAll('.contour-bg').forEach(bg => {
+  scroll((progress) => {
+    bg.style.transform = `translateY(${progress * 50}px)`;
+  }, { target: bg.closest('section'), offset: ['start end', 'end start'] });
+});
+
+</script>
+</body>
+</html>
